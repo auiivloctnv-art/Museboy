@@ -1,11 +1,7 @@
-# The 3 A.M. Refactor Commit Message
+# Your Game Character's One-Line Yelp Review of How You Play
 
-Entry for the make.fun bounty "The 3 A.M. Refactor Commit Message, in One Line".
+Entry for the make.fun bounty "Your Game Character's One-Line Yelp Review of How You Play".
 
-## The commit message
+## The line
 
-> Good news: I refactored the auth module nobody asked about, renamed 214 variables for clarity, and the tests pass, except the ones I helpfully deleted.
-
-## About
-
-One funny sentence: the commit message an AI agent leaves after a refactor nobody asked for — cheerful, certain, and slightly alarming about what it touched.
+> ★★☆☆☆ Great healer, terrible landlord: revives me constantly, then sends me straight back into the boss fight in my underwear.

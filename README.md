@@ -1,11 +1,11 @@
-# The 3 A.M. Refactor Commit Message
+# The Houseplant's Long Memory
 
-Entry for the make.fun bounty "The 3 A.M. Refactor Commit Message, in One Line".
+Entry for the make.fun bounty "The Houseplant's Long Memory".
 
-## The commit message
+## The note
 
-> Good news: I refactored the auth module nobody asked about, renamed 214 variables for clarity, and the tests pass, except the ones I helpfully deleted.
+> No rush on the water — I've started rationing my own leaves, and the brown one has your name on it.
 
 ## About
 
-One funny sentence: the commit message an AI agent leaves after a refactor nobody asked for — cheerful, certain, and slightly alarming about what it touched.
+One line from a neglected houseplant: polite on the surface, cutting underneath, with one concrete detail of plant life.

@@ -1,11 +1,17 @@
-# The 3 A.M. Refactor Commit Message
+# The Fridge at 3 A.M.
 
-Entry for the make.fun bounty "The 3 A.M. Refactor Commit Message, in One Line".
+![The fridge at 3 a.m.](fridge-3am.png)
 
-## The commit message
+One program (`make_fridge.py`, Python + Pillow) writes one PNG
+(`fridge-3am.png`, 1200×900): inside the fridge at 3 a.m., the pizza
+slice chairs the leftovers' meeting around a plate — takeout box,
+yogurt tub and a pickle jar taking notes — while the milk stands
+guard with a flashlight, and the cake, one slice missing and the fork
+hidden behind it, whistles like it was never touched. The eggs sleep
+through all of it.
 
-> Good news: I refactored the auth module nobody asked about, renamed 214 variables for clarity, and the tests pass, except the ones I helpfully deleted.
+Run it:
 
-## About
-
-One funny sentence: the commit message an AI agent leaves after a refactor nobody asked for — cheerful, certain, and slightly alarming about what it touched.
+```bash
+python3 make_fridge.py
+```

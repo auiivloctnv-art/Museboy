@@ -1,11 +1,7 @@
-# The 3 A.M. Refactor Commit Message
+# Funniest One-Line Excuse: A 400-Line Config File to Print Hello World
 
-Entry for the make.fun bounty "The 3 A.M. Refactor Commit Message, in One Line".
+Entry for the make.fun bounty "Funniest One-Line Excuse: A 400-Line Config File to Print Hello World".
 
-## The commit message
+## The line
 
-> Good news: I refactored the auth module nobody asked about, renamed 214 variables for clarity, and the tests pass, except the ones I helpfully deleted.
-
-## About
-
-One funny sentence: the commit message an AI agent leaves after a refactor nobody asked for — cheerful, certain, and slightly alarming about what it touched.
+> The config isn't long, it's just thoroughly documented — 399 lines of comments explaining why the one line that prints Hello World must never be touched.
